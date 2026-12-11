@@ -19,7 +19,7 @@ Install Package Dependencies
 
 `pip install -r requirements.txt`
 
-Install OpenCV seperately
+Install OpenCV separately
 
 `$sudo apt-get install python3-opencv`
 
